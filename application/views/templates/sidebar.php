@@ -75,6 +75,14 @@
     </a>
 </li>
 
+<li class="nav-item">
+    <a class="nav-link"
+       href="<?= site_url('laporan/per_produk'); ?>">
+        <i class="fas fa-box"></i>
+        <span>Penjualan Per Produk</span>
+    </a>
+</li>
+
 <?php endif; ?>
 
 <?php if($this->session->userdata('role') == 'sales'): ?>

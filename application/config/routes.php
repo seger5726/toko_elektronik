@@ -58,3 +58,10 @@ $route['login'] = 'auth';
 $route['login/proses'] = 'auth/login';
 $route['login/forgot_password'] = 'auth/forgot_password';
 $route['logout'] = 'auth/logout';
+
+$route['laporan/produk'] = 'laporan/per_produk';
+$route['laporan/cetak_penjualan_per_sales']
+    = 'laporan/cetak_penjualan_per_sales';
+
+$route['laporan/cetak_per_produk']
+    = 'laporan/cetak_per_produk';

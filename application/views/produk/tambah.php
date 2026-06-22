@@ -1,38 +1,67 @@
-<div class="container-fluid">
-<h2 class="h3 mb-4 text-gray-800">Tambah Produk</h2>
+<div class="row justify-content-center">
 
-<div class="card shadow">
-<div class="card-body">
+    <div class="col-lg-7">
 
-<form method="post" action="<?= site_url('produk/simpan'); ?>">
+        <div class="card shadow border-0">
 
-<div class="form-group">
-<label>Kode Produk</label>
-<input type="text" name="kode_produk" class="form-control" required>
-</div>
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">
+                    <i class="fas fa-box mr-2"></i>
+                    Form Tambah Produk
+                </h5>
+            </div>
 
-<div class="form-group">
-<label>Nama Produk</label>
-<input type="text" name="nama_produk" class="form-control" required>
-</div>
+            <div class="card-body">
 
-<div class="form-group">
-<label>Harga</label>
-<input type="number" name="harga" class="form-control" required>
-</div>
+                <form action="<?= site_url('produk/simpan'); ?>" method="post">
 
-<div class="form-group">
-<label>Stok</label>
-<input type="number" name="stok" class="form-control" required>
-</div>
+                    <div class="form-group">
+                        <label>Kode Produk</label>
+                        <input type="text"
+                               name="kode_produk"
+                               class="form-control">
+                    </div>
 
-<br>
+                    <div class="form-group">
+                        <label>Nama Produk</label>
+                        <input type="text"
+                               name="nama_produk"
+                               class="form-control">
+                    </div>
 
-<button type="submit" class="btn btn-primary">Simpan</button>
-<a href="<?= site_url('buku');?>" class="btn btn-secondary">Kembali</a>
+                    <div class="form-group">
+                        <label>Harga</label>
+                        <input type="number"
+                               name="harga"
+                               class="form-control">
+                    </div>
 
-</form>
+                    <div class="form-group">
+                        <label>Stok</label>
+                        <input type="number"
+                               name="stok"
+                               class="form-control">
+                    </div>
 
-</div>
-</div>
+                    <hr>
+
+                    <button class="btn btn-primary">
+                        <i class="fas fa-save"></i>
+                        Simpan
+                    </button>
+
+                    <a href="<?= site_url('produk'); ?>"
+                       class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i>
+                        Kembali
+                    </a>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </div>

@@ -1,9 +1,23 @@
 <div class="container-fluid">
-<h2 class="h3 mb-4 text-gray-900">Data Sales</h2>
+<div class="d-sm-flex align-items-center justify-content-between mb-4">
 
+    <div>
+        <h1 class="h3 text-dark font-weight-bold mb-1">
+            Data Sales
+        </h1>
 
-<a href="<?= site_url('sales/tambah'); ?>" class="btn btn-primary mb-3">
-    <i class="fas fa-plus"></i> Tambah</a>
+        <p class="text-muted mb-0">
+            Kelola seluruh sales yang tersedia.
+        </p>
+    </div>
+
+    <a href="<?= site_url('sales/tambah'); ?>"
+       class="btn btn-primary shadow-sm">
+        <i class="fas fa-plus"></i>
+        Tambah Sales
+    </a>
+
+</div>
 
     <div class="card shadow mb-4">
         <div class="card-body">

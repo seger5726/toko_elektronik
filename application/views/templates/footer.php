@@ -24,35 +24,5 @@
     });
 });
     </script>
-    <script>
-        var ctx= document.getElementById("chartDashboard");
-        var chart= new Chart(ctx,{
-            type: 'pie',
-            data: {
-                labels:['Kategori', 'Buku'],
-                datasets:[{
-                label:'Jumlah Data',
-                data:[
-                    <?= $total_kategori; ?>,
-                    <?= $total_buku; ?>
-                ],
-                backgroundColor:[
-                    '#4e73df',
-                    '#1cc88a'
-                ]
-            }]
-        },
-        options:{
-            responsive: true,
-            scales: {
-                yAxes: [{
-                    ticks: {
-                        beginAtZero: true,
-                    }
-                }]
-            }
-        }
-    });
-    </script>
 </body>
 </html>

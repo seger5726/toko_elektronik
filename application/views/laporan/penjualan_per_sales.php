@@ -1,9 +1,13 @@
 <div class="container-fluid">
 
-<h2 class="h3 mb-4 text-gray-800">
+<h1 class="h3 mb-4 font-weight-bold">
     Laporan Penjualan Per Sales
-</h2>
-
+</h1>
+<a href="<?= site_url('laporan/cetak_penjualan_per_sales'); ?>"
+   class="btn btn-danger mb-3">
+    <i class="fas fa-print"></i>
+    Cetak
+</a>
 <div class="card shadow">
     <div class="card-body">
 

@@ -157,4 +157,83 @@ class laporan extends CI_Controller{
         $this->load->view('laporan/penjualan_per_sales', $data);
         $this->load->view('templates/footer');
     }
+    
+    public function cetak_penjualan_per_sales()
+    {
+        $this->db->select('
+            sales.nama_sales,
+            COUNT(sales_order.id_order) as total_order,
+            SUM(sales_order.total_harga) as total_penjualan
+        ');
+
+        $this->db->from('sales');
+
+        $this->db->join(
+            'sales_order',
+            'sales_order.id_sales = sales.id_sales',
+            'left'
+        );
+
+        $this->db->group_by('sales.id_sales');
+
+        $data['data'] = $this->db->get()->result();
+
+        $this->load->view(
+            'laporan/cetak_penjualan_per_sales',
+            $data
+        );
+    }
+
+    public function per_produk()
+    {
+        $this->db->select('
+            produk.nama_produk,
+            SUM(sales_order.jumlah) as total_terjual,
+            SUM(sales_order.total_harga) as total_penjualan
+        ');
+
+        $this->db->from('sales_order');
+
+        $this->db->join(
+            'produk',
+            'produk.id_produk = sales_order.id_produk'
+        );
+
+        $this->db->group_by('produk.id_produk');
+
+        $data['laporan'] =
+            $this->db->get()->result();
+
+        $this->load->view('templates/header');
+        $this->load->view('templates/sidebar');
+        $this->load->view('templates/topbar');
+        $this->load->view('laporan/per_produk', $data);
+        $this->load->view('templates/footer');
+    }
+
+    public function cetak_per_produk()
+    {
+        $this->db->select('
+            produk.nama_produk,
+            SUM(sales_order.jumlah) as total_terjual,
+            SUM(sales_order.total_harga) as total_penjualan
+        ');
+
+        $this->db->from('sales_order');
+
+        $this->db->join(
+            'produk',
+            'produk.id_produk = sales_order.id_produk'
+        );
+
+        $this->db->group_by('produk.id_produk');
+
+        $data['laporan'] =
+            $this->db->get()->result();
+
+        $this->load->view(
+            'laporan/cetak_per_produk',
+            $data
+        );
+    }
 }

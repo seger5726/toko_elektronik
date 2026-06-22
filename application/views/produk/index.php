@@ -1,16 +1,23 @@
+<div class="container-fluid">
 <div class="d-sm-flex align-items-center justify-content-between mb-4">
+
     <div>
         <h1 class="h3 text-dark font-weight-bold mb-1">
             Data Produk
         </h1>
+
         <p class="text-muted mb-0">
             Kelola seluruh produk elektronik yang tersedia.
         </p>
     </div>
 
-<a href="<?= site_url('produk/tambah'); ?>" class="btn btn-primary mb-3">
-    <i class="fas fa-plus"></i> Tambah
-</a>
+    <a href="<?= site_url('produk/tambah'); ?>"
+       class="btn btn-primary shadow-sm">
+        <i class="fas fa-plus"></i>
+        Tambah Produk
+    </a>
+
+</div>
 
 <div class="card shadow mb-4">
     <div class="card-body">

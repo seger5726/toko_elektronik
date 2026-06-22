@@ -1,10 +1,23 @@
 <div class="container-fluid">
+<div class="d-sm-flex align-items-center justify-content-between mb-4">
 
-<h2 class="h3 mb-4 text-gray-800">Data Pelanggan</h2>
+    <div>
+        <h1 class="h3 text-dark font-weight-bold mb-1">
+            Data Pelanggan
+        </h1>
 
-<a href="<?= site_url('pelanggan/tambah'); ?>" class="btn btn-primary mb-3">
-    <i class="fas fa-plus"></i> Tambah
-</a>
+        <p class="text-muted mb-0">
+            Kelola seluruh pelanggan yang tersedia.
+        </p>
+    </div>
+
+    <a href="<?= site_url('pelanggan/tambah'); ?>"
+       class="btn btn-primary shadow-sm">
+        <i class="fas fa-plus"></i>
+        Tambah Pelanggan
+    </a>
+
+</div>
 
 <div class="card shadow mb-4">
 <div class="card-body">
